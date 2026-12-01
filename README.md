@@ -2,6 +2,11 @@
 
 **Caso Practico 4 — Programacion de Sistemas Abiertos (UTH)**  
 **Equipo 4** | Docente: Ing. Arvin Rodas
+**INTEGRANTES**
+1. Karina Lizeth Alvarez
+2. Maria Fernanda Alvarez
+3. Jasson 
+4. Enrique Santos 
 
 ## 1. Problema que resuelve
 Una empresa de desarrollo de software con 120 empleados enfrenta perdidas de trazabilidad sobre sus laptops, monitores, servidores y licencias de software: en la ultima auditoria no fue posible determinar quien tenia asignado cada equipo y se pagaron licencias excedidas.
